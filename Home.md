@@ -1,1 +1,1 @@
-Welcome to the nano_daw wiki!
+Go to [contacts](https://github.com/abelkevich/nano_daw/wiki/Contacts)
