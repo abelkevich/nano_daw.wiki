@@ -70,7 +70,7 @@
 * **Sample Call:**
   `track unlink 5 1`
 
-**fragment mute**
+**track mute**
 ----
   _Toggle mute_
 
@@ -80,7 +80,7 @@
 * **Sample Call:**
   `track mute 3`
 
-**fragment solo**
+**track solo**
 ----
   _Toggle solo_
 
