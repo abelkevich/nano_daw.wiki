@@ -40,3 +40,14 @@
 
 * **Sample Call:**
   `audio info 1`
+
+**audio list**
+----
+  _List all available audios_
+
+* **Success Response:**
+  * **Content:** `{"data":[{"id":1,"path":"C:\\audio_samples\\piano.wav"},{"id":2,"path":"C:\\audio_samples\\guitar.wav"}],"status":0}`
+
+* **Sample Call:**
+  `audio list`
+
