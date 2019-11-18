@@ -32,6 +32,9 @@
 ----
   _Get information from audio item_
 
+*  **Params**
+   * `audio_id [int]`
+
 * **Success Response:**
   * **Content:** `{"data":{"path":"C:\\audio_samples\\piano.wav","size":7950527},"status":0}`
 
