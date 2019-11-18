@@ -57,7 +57,7 @@
    * `fragment_id [int]`
 
 * **Sample Call:**
-  `fragment link 5 1`
+  `track link 5 1`
 
 **track unlink**
 ----
@@ -68,7 +68,7 @@
    * `fragment_id [int]`
 
 * **Sample Call:**
-  `fragment unlink 5 1`
+  `track unlink 5 1`
 
 **fragment mute**
 ----
