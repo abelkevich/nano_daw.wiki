@@ -9,4 +9,4 @@
    * `mix_path [string]`
  
 * **Sample Call:**
-  `session render 1 mix.wav`
+  `render session 1 mix.wav`
