@@ -6,18 +6,19 @@
   _Create new track_
 
 *  **Params**
+   * `session_id [int]` - session id
    * `name [string]` - track name
  
 * **Sample Call:**
-  `track add guitar`
+  `track add 1 guitar`
 
 * **Success Response:**
-  * **Content:** `{"data":{"id":"1"},"status":0}`
+  * **Content:** `{"data":{"id":"2"},"status":0}`
 
 
 **track remove**
 ----
-  _Remove track_
+  _Remove track and all linked fragments_
 
 *  **Params**
    * `track_id [int]`
@@ -47,28 +48,6 @@
 
 * **Sample Call:**
   `track list`
-
-**track link**
-----
-  _Link fragment to track_
-
-*  **Params**
-   * `track_id [int]`
-   * `fragment_id [int]`
-
-* **Sample Call:**
-  `track link 5 1`
-
-**track unlink**
-----
-  _Unlink fragment from track_
-
-*  **Params**
-   * `track_id [int]`
-   * `fragment_id [int]`
-
-* **Sample Call:**
-  `track unlink 5 1`
 
 **track mute**
 ----
@@ -101,16 +80,16 @@
 * **Sample Call:**
   `track gain 3 77`
 
-**track volume**
+**track level**
 ----
-  _Set volume_
+  _Set level_
 
 *  **Params**
    * `track_id [int]`
-   * `volume [int]` - volume in range from 0 to 100
+   * `level [int]` - level in range from 0 to 100
 
 * **Sample Call:**
-  `track volume 3 100`
+  `track level 3 100`
 
 **track pan**
 ----
