@@ -6,18 +6,19 @@
   _Create new fragment and link it to audio_
 
 *  **Params**
+   * `track_id [int]` - track id
    * `audio_id [int]` - audio id
  
 * **Sample Call:**
-  `fragment add 1`
+  `fragment add 2 1`
 
 * **Success Response:**
-  * **Content:** `{"data":{"id":"2"},"status":0}`
+  * **Content:** `{"data":{"id":"3"},"status":0}`
 
 
 **fragment remove**
 ----
-  _Remove audio_
+  _Remove fragment_
 
 *  **Params**
    * `fragment_id [int]`
