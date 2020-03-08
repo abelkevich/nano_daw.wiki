@@ -1,7 +1,7 @@
 
 ***Session***
 ----
-**session create**
+**session add**
 ----
   _Create new session_
 
@@ -13,20 +13,18 @@
 * **Sample Call:**
   `session create sample sample.proj 48000`
 
-* **Notes:**
-  _Supporting only 48kHz format, if passed any different value command may throw error_
+* **Success Response:**
+  * **Content:** `{"data":{"id":"2"},"status":0}`
 
-
-
-**session link**
+**session remove**
 ----
-  _Link track to current session_
+  _Remove session and all linked tracks_
 
 *  **Params**
-   * `track_id [int]`
+   * `session_id [int]`
  
 * **Sample Call:**
-  `session link 1`
+  `session remove 1`
 
 **session info**
 ----
